@@ -2,7 +2,7 @@
 
 **Django is a high-level, open-source web framework written in Python. It helps developers build secure, scalable, and maintainable web applications quickly by providing built-in components for common web development tasks.**
 
-**Django follows the MTV (Model–Template–View) architectural pattern and includes features such as an ORM, authentication, URL routing, an administrative interface, and form handling.**
+**Django follows the MTV (Model–Template–View) architectural pattern and includes features such as an ORM (Object-Relational Mapping,), authentication, URL routing, an administrative interface, and form handling.**
 
 ## Why do we use Django?
 
