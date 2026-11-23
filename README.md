@@ -29,12 +29,30 @@ Testing	Supports automated application tests	Test employee APIs
 Internationalization	Supports multiple languages	English and Hindi
 Async support	Supports asynchronous request handling in appropriate contexts	Async views and I/O
 -->
-# Setup Workspace
+# Workspace Setup For Django
 
-> install python
-> 
+- python
+- pip
+- vscode
+- cammand prompt or terminal   
 
+## What is pip 
 
+**PIP is Python's package installer. It helps developers install and manage external Python packages.when we building a Python application that requires package.**
+
+| Package |	Purpose |
+| ----- | ----- |
+| Django | Web development |
+| Flask |	Web framework |
+| NumPy |	Mathematical calculations |
+| Pandas | Data analysis |
+| Requests |	HTTP requests |
+| PyMongo |	MongoDB connectivity |
+| SQLAlchemy |	SQL database ORM |
+| Pillow |	Image processing |
+
+- PyPI = Package Store.
+- PIP = Package Installer.
 
 
 ## How to Setup Django App
