@@ -13,6 +13,7 @@
 - Authentication and authorization
 - Administrative access to manage records
 
+<!--
 ## Feature	Explanation	Example
 
 ORM :	Interacts with databases using Python objects	Employee.objects.all()
@@ -27,6 +28,14 @@ Migrations	Tracks database schema changes	makemigrations
 Testing	Supports automated application tests	Test employee APIs
 Internationalization	Supports multiple languages	English and Hindi
 Async support	Supports asynchronous request handling in appropriate contexts	Async views and I/O
+-->
+# Setup Workspace
+
+> install python
+> 
+
+
+
 
 ## How to Setup Django App
 
@@ -46,15 +55,6 @@ Async support	Supports asynchronous request handling in appropriate contexts	Asy
 
 > python manage.py runserver 6000
 
-## Django Directory Structure
-
-- manage.py : main file
-- template : html file
-- static : css, js, Fonts, Image
-- media : 
-
-- settings.py
-- urls.py
-- views.py
+- Ref : https://pypi.org/project/virtualenv/
 
 
