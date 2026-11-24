@@ -13,22 +13,7 @@
 - Authentication and authorization
 - Administrative access to manage records
 
-<!--
-## Feature	Explanation	Example
 
-ORM :	Interacts with databases using Python objects	Employee.objects.all()
-Authentication :	Handles users, passwords, and login	User login system
-Admin panel :	Provides a built-in administrative interface	Manage employees
-URL routing :	Maps URLs to views	/employees/
-Templates :	Generates dynamic HTML	Display employee details
-Forms	Validates and processes user input	Registration form
-Security	Includes protections against common web vulnerabilities	CSRF protection
-Middleware	Processes requests and responses globally	Authentication checks
-Migrations	Tracks database schema changes	makemigrations
-Testing	Supports automated application tests	Test employee APIs
-Internationalization	Supports multiple languages	English and Hindi
-Async support	Supports asynchronous request handling in appropriate contexts	Async views and I/O
--->
 # Workspace Setup For Django
 
 - python
@@ -55,11 +40,41 @@ Async support	Supports asynchronous request handling in appropriate contexts	Asy
 - PIP = Package Installer.
 
 
+## What is a Python Virtual Environment?
+
+**A virtual environment creates an isolated Python environment for an individual project.**
+
+- Project A uses Django 5.
+- Project B uses Django 4.
+- Project C uses Flask.
+
+- Ref : https://pypi.org/project/virtualenv/
+
+```python
+
+pip install virtualenv
+
+python -m venv venv
+
+# windows
+venv\Scripts\activate
+
+# linux
+source venv/bin/activate
+
+deactivate
+
+```
+
 ## How to Setup Django App
 
 > python --version
 
 > pip --version
+
+> python -m venv venv
+
+> venv\Scripts\activate
 
 > pip freeze : Check Package list
 
@@ -69,10 +84,31 @@ Async support	Supports asynchronous request handling in appropriate contexts	Asy
 
 > python manage.py runserver
 
-## App URL : http://127.0.0.1:8000
-
 > python manage.py runserver 6000
+ 
 
-- Ref : https://pypi.org/project/virtualenv/
+## App URL : http://127.0.0.1:6000
+
+
+
+
+
+
+<!--
+## Feature	Explanation	Example
+
+ORM :	Interacts with databases using Python objects	Employee.objects.all()
+Authentication :	Handles users, passwords, and login	User login system
+Admin panel :	Provides a built-in administrative interface	Manage employees
+URL routing :	Maps URLs to views	/employees/
+Templates :	Generates dynamic HTML	Display employee details
+Forms	Validates and processes user input	Registration form
+Security	Includes protections against common web vulnerabilities	CSRF protection
+Middleware	Processes requests and responses globally	Authentication checks
+Migrations	Tracks database schema changes	makemigrations
+Testing	Supports automated application tests	Test employee APIs
+Internationalization	Supports multiple languages	English and Hindi
+Async support	Supports asynchronous request handling in appropriate contexts	Async views and I/O
+-->
 
 
