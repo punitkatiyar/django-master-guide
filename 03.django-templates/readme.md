@@ -48,6 +48,80 @@ myapp/
         home.html
 ```
 
+## Passing Python data to HTML using context
+
+> One of the most important features of render() is passing data from Python views to HTML templates.
+
+```py
+# views.py
+from django.shortcuts import render
+
+def home(request):
+
+    context = {
+        'name': 'Punit',
+        'age': 32,
+        'course': 'Django',
+    }
+
+    return render(request, 'home.html', context)
+```
+
+```
+# home.html
+<h1>Hello, {{ name }}</h1>
+
+<p>Age: {{ age }}</p>
+
+<p>Course: {{ course }}</p>
+
+```
+
+## Passing a list to the render method
+
+```py
+# views.py
+
+from django.shortcuts import render
+
+def students(request):
+
+    student_list = [
+        'Rahul',
+        'Amit',
+        'Priya',
+        'Neha',
+    ]
+
+    context = {
+        'students': student_list
+    }
+
+    return render(request, 'students.html', context)
+```
+
+```py
+# students.html
+<h2>Student List</h2>
+
+<ul>
+    {% for student in students %}
+        <li>{{ student }}</li>
+    {% endfor %}
+</ul>
+```
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
