@@ -27,3 +27,27 @@ render(request, template_name, context=None, content_type=None, status=None, usi
 | status |	HTTP status code |
 | using |	Template engine name |
 
+## Create A View
+
+```py
+from django.shortcuts import render
+
+def home(request):
+    return render(request, 'home.html')
+```
+
+- request: Current browser request.
+- home.html : Template file.
+- render(): Returns the HTML response.
+
+## Create an HTML template
+
+```
+myapp/
+    templates/
+        home.html
+```
+
+
+
+
