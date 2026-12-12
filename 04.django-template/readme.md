@@ -4,9 +4,6 @@
 {% extends %}
 {% block %}
 {% include %}
-{% load %}
-{% url %}
-{% csrf_token %}
 ```
 
 ## 1. {% extends %} — Template Inheritance
