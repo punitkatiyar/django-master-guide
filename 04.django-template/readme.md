@@ -78,4 +78,113 @@ myproject/
 {% endblock %}
 ```
 
+## 2. {% block %} — Define Replaceable Sections
+
+**Purpose: Defines sections in a parent template that child templates can override.**
+
+### Syntax
+
+```
+{% block block_name %}
+
+    Content
+
+{% endblock %}
+```
+## base.html
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>
+        {% block title %}
+            My Website
+        {% endblock %}
+    </title>
+
+</head>
+
+<body>
+
+    {% block header %}
+        <h1>Welcome</h1>
+    {% endblock %}
+
+    {% block content %}
+    {% endblock %}
+
+    {% block footer %}
+        <p>Default Footer</p>
+    {% endblock %}
+
+</body>
+</html>
+```
+
+## Child template home.html
+
+```html
+{% extends "base.html" %}
+
+{% block title %}
+    Home Page
+{% endblock %}
+
+{% block content %}
+
+    <h2>Home Page Content</h2>
+
+    <p>Welcome to our website.</p>
+
+{% endblock %}
+```
+
+## 3. {% include %} — Reusable HTML Components
+
+**Purpose: Includes another HTML template inside the current template.**
+
+### Project Structure
+```
+templates/
+│
+├── base.html
+│
+├── components/
+│   ├── navbar.html
+│   ├── footer.html
+│   ├── sidebar.html
+│   └── alert.html
+│
+└── home.html
+```
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Website</title>
+</head>
+
+<body>
+
+    {% include "components/navbar.html" %}
+
+    {% block content %}
+    {% endblock %}
+
+    {% include "components/footer.html" %}
+
+</body>
+</html>
+```
+
+
+
+
+
+
+
+
 
