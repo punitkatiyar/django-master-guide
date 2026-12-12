@@ -40,3 +40,35 @@ STATIC_URL = "static/"
 
 ```
 
+## JavaScript Static File
+
+```py
+{% load static %}
+
+<script src="{% static 'js/app.js' %}"></script>
+
+<button onclick="showMessage()">
+    Click Me
+</button>
+```
+
+## Images
+
+```
+{% load static %}
+
+<img src="{% static 'images/logo.png' %}" alt="Logo">
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
