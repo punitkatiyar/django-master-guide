@@ -157,6 +157,8 @@ templates/
 └── home.html
 ```
 
+## Template
+
 ```html
 <!DOCTYPE html>
 <html>
@@ -176,6 +178,26 @@ templates/
 </body>
 </html>
 ```
+
+## Passing variables using include
+
+```html
+{% include "components/user_card.html" with user=user %}
+
+# components/user_card.html
+
+<div class="user-card">
+
+    <h2>{{ user.name }}</h2>
+
+    <p>{{ user.role }}</p>
+
+</div>
+
+```
+
+
+
 
 
 
