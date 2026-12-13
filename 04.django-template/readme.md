@@ -223,6 +223,46 @@ templates/
 </html>
 ```
 
+## 5. {% url %} — Dynamic URL Generation
+
+**Purpose: Generates URLs using the names defined in Django's URL configuration.**
+
+### Static URL
+```
+path("products/", views.product_list, name="product_list")
+
+<a href="{% url 'product_list' %}">
+    Products
+</a>
+
+```
+
+## Dynamic URLs with parameters
+
+```py
+# urls.py
+path(
+    "products/<int:id>/",
+    views.product_detail,
+    name="product_detail"
+)
+
+# views.py
+
+def product_detail(request, id):
+    return render(request, "product_detail.html", {
+        "product_id": id
+    })
+
+# template
+
+<a href="{% url 'product_detail' id=10 %}">
+    View Product
+</a>
+```
+
+
+
 
 
 
