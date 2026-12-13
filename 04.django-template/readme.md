@@ -196,6 +196,33 @@ templates/
 
 ```
 
+## 4. {% load %} — Load Template Libraries
+
+**Purpose: Loads template tag and filter libraries so that you can use their functionality.**
+
+```html
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <link rel="stylesheet"
+          href="{% static 'css/style.css' %}">
+
+</head>
+<body>
+
+    <h1>My Django Website</h1>
+
+    <img src="{% static 'images/logo.png' %}" alt="Logo">
+
+    <script src="{% static 'js/app.js' %}"></script>
+
+</body>
+</html>
+```
+
 
 
 
