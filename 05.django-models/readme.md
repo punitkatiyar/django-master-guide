@@ -1,4 +1,4 @@
-# Djnago ORM
+# Djnago ORM (Object Relational Mapper)
 
 **A Django Model is a Python class that defines the structure of a database table.**
 
