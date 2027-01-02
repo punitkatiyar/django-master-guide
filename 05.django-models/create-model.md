@@ -14,7 +14,7 @@
 
 ## Create App And view 
 
-> python manage.py startapp products
+> python manage.py startapp student
 
 
 ```py
