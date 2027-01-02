@@ -14,6 +14,12 @@ class Profile(models.Model):
 
 ## Create A Table Profile
 
+> python manage.py makemigrations
+
+> python manage.py migrate
+
+> python manage.py showmigrations
+
 > python manage.py sqlmigrate contact 0001
 
 > python manage.py migrate
