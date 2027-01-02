@@ -14,6 +14,10 @@ class Profile(models.Model):
 
 ## Create A Table Profile
 
+> python manage.py sqlmigrate contact 0001
+
+
+
 
 
 
