@@ -64,6 +64,8 @@ class Profile(models.Model):
 ## Display Data
 
 ```py
+from student.models import Profile
+
 def home(req):
     stu=Profile.objects.all()
     stu=Profile.objects.get(name='punit')
