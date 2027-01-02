@@ -56,7 +56,7 @@ class Profile(models.Model):
 
 - python manage.py showmigrations
 
-- python manage.py sqlmigrate contact 0001
+- python manage.py sqlmigrate student 0001
 
 - python manage.py migrate
 
